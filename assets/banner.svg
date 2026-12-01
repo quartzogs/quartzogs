@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Quartzo Gráfica &amp; Studio">
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60" />
+    </filter>
+    <linearGradient id="faixa" x1="0" x2="1">
+      <stop offset="0" stop-color="#00C8FF" />
+      <stop offset=".5" stop-color="#FF007A" />
+      <stop offset="1" stop-color="#FFD600" />
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="28" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="#FFF6E6" />
+    <circle cx="80" cy="40" r="190" fill="#00C8FF" opacity=".45" filter="url(#blur)" />
+    <circle cx="1150" cy="320" r="210" fill="#FF007A" opacity=".40" filter="url(#blur)" />
+    <circle cx="1040" cy="10" r="140" fill="#FFD600" opacity=".45" filter="url(#blur)" />
+    <circle cx="560" cy="380" r="150" fill="#FFC8D9" opacity=".7" filter="url(#blur)" />
+  </g>
+
+  <!-- cristal -->
+  <g transform="translate(150 90)">
+    <polygon points="45,0 135,0 180,80 135,160 45,160 0,80" fill="#FF007A" />
+    <polygon points="45,0 135,0 90,80" fill="#00C8FF" />
+    <polygon points="0,80 45,0 90,80" fill="#7FE3FF" />
+    <polygon points="135,0 180,80 90,80" fill="#FF6FB0" />
+    <polygon points="45,160 135,160 90,80" fill="#FFD600" />
+    <polygon points="0,80 45,160 90,80" fill="#111111" opacity=".85" />
+    <polygon points="180,80 135,160 90,80" fill="#FFB800" />
+    <polygon points="90,80 135,0 180,80" fill="#FFFFFF" opacity=".18" />
+  </g>
+
+  <!-- texto -->
+  <g font-family="Montserrat, Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#111111">
+    <text x="400" y="185" font-size="104" font-weight="800" letter-spacing="4">QUARTZO</text>
+    <text x="406" y="232" font-size="24" font-weight="600" letter-spacing="11">GRÁFICA &amp; STUDIO</text>
+  </g>
+  <rect x="406" y="262" width="300" height="7" rx="3.5" fill="url(#faixa)" />
+</svg>
